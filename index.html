@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>山河行记 · 风景图鉴 | 首页</title>
+  <meta name="description" content="山河行记——一卷关于山川、湖海、林野与城郭的风景图鉴，收录沿途的山河与光影。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2316262b'/><path d='M18 70L40 36l13 19 9-11 20 26z' fill='none' stroke='%23c39456' stroke-width='5' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css"><!-- 首页专属样式 -->
+</head>
+<body data-page="index">
+
+  <!-- ==========================================================
+       顶部导航
+       ========================================================== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="山河行记 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 19l7-11 4.5 6.5L16.5 10 22 19z"></path>
+            <circle cx="17.5" cy="5.5" r="2"></circle>
+          </svg>
+        </span>
+        <span class="brand-text"><b>山河行记</b><span>LANDSCAPES JOURNAL</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="index.html" data-nav="index">首页</a>
+        <a href="page-2.html" data-nav="page-2">山川</a>
+        <a href="page-3.html" data-nav="page-3">湖海</a>
+        <a href="page-4.html" data-nav="page-4">林野</a>
+        <a href="page-5.html" data-nav="page-5">城郭</a>
+        <a href="#about" data-nav="about">关于图鉴</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= 04 首屏 ================= -->
+    <section class="hero" id="hero">
+      <div class="hero-media" id="heroMedia">
+        <img src="img/hero.jpg" alt="日出时分的雪山与云海">
+      </div>
+      <div class="hero-inner">
+        <div class="wrap hero-content">
+          <p class="hero-kicker"><i></i>A JOURNEY THROUGH LANDSCAPES · 2026</p>
+          <h1 class="hero-title">山河行记</h1>
+          <p class="hero-title-en">A Journal of Mountains &amp; Waters</p>
+          <div class="hero-line"></div>
+          <p class="hero-lead">把一路见过的风景，<br>写成一卷可以慢慢翻的图鉴。</p>
+          <p class="hero-sub">从雪线之上的山川，到晨雾里的湖泊、林间与古老的城郭——这里收录一路见过的风景，与它们最值得被看见的时刻。</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#collection">开启风景之旅 <span class="arrow">→</span></a>
+            <a class="btn btn-outline" href="#team">本册目录 <span class="arrow">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-side" aria-hidden="true">
+        <span class="place">雪 山 云 海</span>
+        <span class="coord">SUNRISE · ABOVE THE CLOUDS</span>
+        <span class="rule"></span>
+      </div>
+      <p class="hero-page-num" aria-hidden="true"><b>01</b> / 05</p>
+      <a class="hero-scroll" href="#about" aria-label="向下滚动">
+        <span class="mouse"><i></i></span>
+        <span>SCROLL</span>
+      </a>
+    </section>
+
+    <!-- ================= 05 关于图鉴 ================= -->
+    <section class="section intro reveal" id="about">
+      <div class="wrap intro-layout">
+        <div class="intro-body">
+          <p class="eyebrow">About the journal · 关于图鉴</p>
+          <h2 class="section-title">把山河收进<em>一卷图鉴</em></h2>
+          <p>这不是一份景点清单，而是一份可以读很久的风景记录：有山的轮廓、水的呼吸、林间的光，也有人在山河之间留下的痕迹。</p>
+          <p>我们按地貌与气息，把沿途所见分为山川、湖海、林野与城郭四章。每章独立成篇，也彼此相连；你可以从任意一章开始，或顺着编号慢慢翻下去。</p>
+          <p class="intro-sign">山河行记 · <b>风景图鉴 第一卷</b> · 持续收录中</p>
+        </div>
+        <div class="stat-grid" aria-label="图鉴数据">
+          <div class="stat-item">
+            <div class="stat-num"><span class="counter" data-target="5">0</span><span class="unit">章</span></div>
+            <p class="stat-label">章节目录</p>
+            <p class="stat-note">从序章到城郭</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num"><span class="counter" data-target="4">0</span><span class="unit">类</span></div>
+            <p class="stat-label">地貌主题</p>
+            <p class="stat-note">山川 · 湖海 · 林野 · 城郭</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num"><span class="counter" data-target="10">0</span><span class="unit">帧</span></div>
+            <p class="stat-label">沿途影像</p>
+            <p class="stat-note">晨雾、星夜与日出</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num"><span class="counter" data-target="1">0</span><span class="unit">册</span></div>
+            <p class="stat-label">风景图鉴</p>
+            <p class="stat-note">一卷可以慢慢翻的山河</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 风景图鉴 ================= -->
+    <section class="section collection reveal" id="collection">
+      <div class="wrap">
+        <div class="collection-head">
+          <div>
+            <p class="eyebrow">The collection · 风景图鉴</p>
+            <h2 class="section-title">四个主题，<em>四段旅程</em></h2>
+            <p class="section-desc">点击任意一章，走进一处风景。从雪线到海岸，从林间到古老的城郭，每一章都是一段完整的旅程。</p>
+          </div>
+          <p class="head-index">02 — 05 / 05</p>
+        </div>
+
+        <div class="card-grid">
+
+          <a class="scene-card" href="page-2.html">
+            <img src="img/mountain.jpg" alt="雪山与山脊" loading="lazy">
+            <div class="scene-top">
+              <span class="scene-num">02</span>
+              <span class="scene-status">雪线之上</span>
+            </div>
+            <div class="scene-bottom">
+              <h3 class="scene-name">山川</h3>
+              <p class="scene-en">Mountains</p>
+              <p class="scene-desc">雪线、山脊与云海，记录大地隆起的姿态。</p>
+              <span class="scene-enter">进入章节 <span class="arrow">→</span></span>
+            </div>
+          </a>
+
+          <a class="scene-card" href="page-3.html">
+            <img src="img/water.jpg" alt="湖泊与远山" loading="lazy">
+            <div class="scene-top">
+              <span class="scene-num">03</span>
+              <span class="scene-status">水的形状</span>
+            </div>
+            <div class="scene-bottom">
+              <h3 class="scene-name">湖海</h3>
+              <p class="scene-en">Waters</p>
+              <p class="scene-desc">从高山湖泊到辽阔海岸，看水的千万种形状。</p>
+              <span class="scene-enter">进入章节 <span class="arrow">→</span></span>
+            </div>
+          </a>
+
+          <a class="scene-card" href="page-4.html">
+            <img src="img/forest.jpg" alt="阳光洒进森林" loading="lazy">
+            <div class="scene-top">
+              <span class="scene-num">04</span>
+              <span class="scene-status">林间光影</span>
+            </div>
+            <div class="scene-bottom">
+              <h3 class="scene-name">林野</h3>
+              <p class="scene-en">Forests &amp; Fields</p>
+              <p class="scene-desc">林间的光、草野的风，最安静的那部分风景。</p>
+              <span class="scene-enter">进入章节 <span class="arrow">→</span></span>
+            </div>
+          </a>
+
+          <a class="scene-card" href="page-5.html">
+            <img src="img/town.jpg" alt="秋日长城与山峦" loading="lazy">
+            <div class="scene-top">
+              <span class="scene-num">05</span>
+              <span class="scene-status">山河与岁月</span>
+            </div>
+            <div class="scene-bottom">
+              <h3 class="scene-name">城郭</h3>
+              <p class="scene-en">Heritage</p>
+              <p class="scene-desc">山河之间，人与岁月共同留下的风景。</p>
+              <span class="scene-enter">进入章节 <span class="arrow">→</span></span>
+            </div>
+          </a>
+
+        </div>
+
+        <div class="collection-foot">
+          <p><span class="dot"></span>四个主题章节按地貌与气息划分，可任选一章开始阅读。</p>
+          <p class="latin">Five chapters, one journey.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 07 沿途拾景 ================= -->
+    <section class="section gallery reveal" id="gallery">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow center">Moments · 沿途拾景</p>
+          <h2 class="section-title">风景总在<em>不经意处</em></h2>
+          <p class="section-desc">几帧沿途遇见的瞬间，留在这册图鉴的扉页。</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="g-item">
+            <img src="img/g1.jpg" alt="晨雾中的山峦" loading="lazy">
+            <figcaption class="g-cap"><b>雾起时</b><span>MORNING MIST</span></figcaption>
+          </figure>
+          <figure class="g-item">
+            <img src="img/g2.jpg" alt="星空下的雪山" loading="lazy">
+            <figcaption class="g-cap"><b>星夜</b><span>STARRY NIGHT</span></figcaption>
+          </figure>
+          <figure class="g-item">
+            <img src="img/g3.jpg" alt="林间瀑布" loading="lazy">
+            <figcaption class="g-cap"><b>林间水声</b><span>WATERFALL</span></figcaption>
+          </figure>
+          <figure class="g-item">
+            <img src="img/g4.jpg" alt="田野日出" loading="lazy">
+            <figcaption class="g-cap"><b>日出</b><span>FIRST LIGHT</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 08 本册目录 ================= -->
+    <section class="section team reveal" id="team">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Contents · 本册目录</p>
+          <h2 class="section-title">五卷山河，<em>从任意一页开始</em></h2>
+          <p class="section-desc">按地貌与气息分为五章，每章独立成篇，也彼此相连。选一处想看的风景，慢慢读下去。</p>
+        </div>
+        <div class="team-grid">
+          <a class="member" href="index.html">
+            <div class="member-top"><span class="member-id">01</span><span class="member-avatar">序</span></div>
+            <p class="member-page">序章 · 总览</p>
+            <p class="member-role">山河行记 / 风景图鉴</p>
+            <p class="member-state"><i></i>阅读全文 →</p>
+          </a>
+          <a class="member" href="page-2.html">
+            <div class="member-top"><span class="member-id">02</span><span class="member-avatar">山</span></div>
+            <p class="member-page">山川篇</p>
+            <p class="member-role">MOUNTAINS · 雪线之上</p>
+            <p class="member-state"><i></i>阅读全文 →</p>
+          </a>
+          <a class="member" href="page-3.html">
+            <div class="member-top"><span class="member-id">03</span><span class="member-avatar">水</span></div>
+            <p class="member-page">湖海篇</p>
+            <p class="member-role">WATERS · 水的形状</p>
+            <p class="member-state"><i></i>阅读全文 →</p>
+          </a>
+          <a class="member" href="page-4.html">
+            <div class="member-top"><span class="member-id">04</span><span class="member-avatar">林</span></div>
+            <p class="member-page">林野篇</p>
+            <p class="member-role">FORESTS · 林间光影</p>
+            <p class="member-state"><i></i>阅读全文 →</p>
+          </a>
+          <a class="member" href="page-5.html">
+            <div class="member-top"><span class="member-id">05</span><span class="member-avatar">城</span></div>
+            <p class="member-page">城郭篇</p>
+            <p class="member-role">HERITAGE · 山河与岁月</p>
+            <p class="member-state"><i></i>阅读全文 →</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 09 结尾横幅 ================= -->
+    <section class="cta">
+      <div class="cta-media"><img src="img/band.jpg" alt="开阔的山谷风景" loading="lazy"></div>
+      <div class="wrap">
+        <div class="cta-inner">
+          <p class="eyebrow">To be continued · 未完待续</p>
+          <h2 class="cta-title">风景还在路上，<br>愿你也走进其中。</h2>
+          <p class="cta-desc">从任意一章开始，慢慢翻过这卷山河。</p>
+          <div class="cta-actions">
+            <a class="btn btn-gold" href="#collection">浏览图鉴 <span class="arrow">→</span></a>
+            <a class="btn btn-outline" href="page-2.html">从山川篇开始 <span class="arrow">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= 页脚 ================= -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 19l7-11 4.5 6.5L16.5 10 22 19z"></path><circle cx="17.5" cy="5.5" r="2"></circle>
+              </svg>
+            </span>
+            <span class="brand-text"><b>山河行记</b><span>LANDSCAPES JOURNAL</span></span>
+          </a>
+          <p>一卷关于山川、湖海、林野与城郭的风景图鉴，收录沿途的山河与光影。</p>
+        </div>
+        <div>
+          <h4>章节目录</h4>
+          <ul class="footer-links">
+            <li><span>01</span><a href="index.html">首页 · 总览</a></li>
+            <li><span>02</span><a href="page-2.html">山川篇</a></li>
+            <li><span>03</span><a href="page-3.html">湖海篇</a></li>
+            <li><span>04</span><a href="page-4.html">林野篇</a></li>
+            <li><span>05</span><a href="page-5.html">城郭篇</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>本站导览</h4>
+          <ul class="footer-links">
+            <li><a href="#about">关于图鉴</a></li>
+            <li><a href="#collection">风景图鉴</a></li>
+            <li><a href="#gallery">沿途拾景</a></li>
+            <li><a href="#team">本册目录</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> 山河行记 · 风景图鉴</p>
+        <p class="latin">Five chapters, one journey.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+  <script src="js/index.js"></script><!-- 首页专属脚本 -->
+</body>
+</html>
